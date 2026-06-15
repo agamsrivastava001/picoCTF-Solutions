@@ -17,9 +17,18 @@ Welcome to my repository tracking my solutions, flags, and methodologies for **p
 
 | Category | Challenge Name | Points | Core Concept Learned |
 | :--- | :--- | :--- | :--- |
-| `Coming Soon` | Getting started tomorrow on the local laptop environment. | - | ⏳ Ready to Start |
+
+| General Skills | `Environment Setup` | 0 | Verified CTF environment and initialized problem-solving logs. | 🛠️ In Progress |
 
 ---
 
+--- 
 ## 📊 Objective
 To train my analytical thinking and speed-solving skills under pressure, matching the standards required for the IIT Kanpur on-campus hackathon stage.
+
+---
+
+### 📅 Preparation Status: 16-06-2026
+* **Completed:** Local setup configured on the new laptop.
+* **Target:** Starting with the **General Skills** section tomorrow to capture my first set of flags for the IITK hackathon stage!
+* 
